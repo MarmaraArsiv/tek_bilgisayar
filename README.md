@@ -2469,6 +2469,9 @@ Bu bölümde reponun hazırlanmasında katkıda bulunan insanlar listelenmiştir
 <p align='center'><a href='https://github.com/arslnnburaak'><img src='https://github.com/arslnnburaak.png?size=128' width='64' alt='arslnnburaak'></a></p>
 <h3 align='center'>💫 <b><i>arslnnburaak</i></b> 💫<br><sub><a href='https://github.com/arslnnburaak'>GitHub</a></sub></h3>
 
+<p align='center'><a href='https://github.com/basriarin'><img src='https://github.com/basriarin.png?size=128' width='64' alt='basriarin'></a></p>
+<h3 align='center'>💫 <b><i>basriarin</i></b> 💫<br><sub><a href='https://github.com/basriarin'>GitHub</a></sub></h3>
+
 </details>
 
 
